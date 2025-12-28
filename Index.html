@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Busy Playing Cricket</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(#e8f5e9, #c8e6c9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .bat {
+            font-size: 70px;
+            animation: swing 0.8s infinite alternate;
+            display: inline-block;
+        }
+
+        @keyframes swing {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(-35deg); }
+        }
+
+        .text {
+            margin: 20px 0;
+            font-size: 20px;
+            font-weight: bold;
+            color: #1b5e20;
+            animation: fade 2s infinite;
+        }
+
+        @keyframes fade {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .wa-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: #25D366;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 30px;
+            text-decoration: none;
+        }
+
+        .wa-btn:hover {
+            background: #1ebe5d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="bat">🏏</div>
+        <div class="text">
+            I have to play cricket,<br>
+            that's why I will not come 😄
+        </div>
+
+        <a class="wa-btn"
+           href="https://wa.me/?text=I%20have%20to%20play%20cricket%20🏏%20that’s%20why%20I%20will%20not%20come"
+           target="_blank">
+            📲 Send on WhatsApp
+        </a>
+    </div>
+
+</body>
+  </html>
